@@ -237,9 +237,9 @@ let device = document.getElementById("device").value;
 let issue = document.getElementById("issue").value;
 
 let msg =
-`New Service Request: ${device}
+`New Service Request:
+Device: ${device}
 Issue: ${issue}`;
-
 let url = "https://wa.me/265995167657?text=" + encodeURIComponent(msg);
 
 window.open(url, "_blank");
